@@ -2,6 +2,48 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.0.
 
+## Atualização do Nodejs nas máquinas do Labin
+
+### atualizando o apt
+```bash
+sudo apt update
+```
+
+### removendo a instalação do nodejs via apt porque está muito antiga
+```bash
+sudo apt remove -y nodejs
+sudo apt autoremove -y
+```
+
+### Instalando o curl
+```bash
+sudo apt install -y curl
+```
+
+### Instalando NodeJS usando nvm (instala no diretorio ~/.nvm do usuario) - incompatível com apt-get
+#### recomendação do próprio nodejs.com - as instalações com apt-get ficam muito defasadas 
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+nvm -v
+```
+
+### Instalando a versão LTS do NodeJS
+```bash
+nvm install --lts
+nvm use --lts
+node -v
+npm -v
+```
+
+### instalando o Angular client
+```bash
+npm install -g @angular/cli
+```
+
+# Comandos do Angular
 ## Development server
 
 To start a local development server, run:
